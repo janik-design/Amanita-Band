@@ -1,8 +1,8 @@
 # Amanita
 
-Seria małych, szybkich i oszczędnych programów dla Windows z jednym wyglądem. Strona: https://www.amanita.band
+Seria małych, szybkich i oszczędnych programów z jednym wyglądem: dla Windows, a Amanita Notes także na Androida. Strona: https://www.amanita.band
 
-*A series of small, fast and light Windows programs with one look. Website: https://www.amanita.band*
+*A series of small, fast and light programs with one look: for Windows, and Amanita Notes also for Android. Website: https://www.amanita.band*
 
 Tu są **gotowe programy do pobrania** (kod źródłowy nie jest publiczny). / Ready-to-download programs live here (the source code is not public).
 
@@ -15,14 +15,21 @@ Tu są **gotowe programy do pobrania** (kod źródłowy nie jest publiczny). / R
 Wszystkie wydania: [Releases](https://github.com/janik-design/Amanita-Band/releases).
 
 ## Jak zacząć / Getting started
-Pobierz ZIP, rozpakuj, uruchom `.exe`. Nie trzeba instalować. Windows 10 lub 11 (64-bit). / Download the ZIP, unzip it and run the `.exe`. No installer. Windows 10 or 11 (64-bit).
+**Windows 10 lub 11 (64-bit):** pobierz ZIP, rozpakuj, uruchom `.exe`. Nie trzeba instalować. / **Windows 10 or 11 (64-bit):** download the ZIP, unzip it and run the `.exe`. No installer.
 
-Programy nie są jeszcze podpisane, więc Windows może pokazać „System Windows ochronił ten komputer”: kliknij **Więcej informacji → Uruchom mimo to**. / The programs are not code-signed yet, so Windows may show "Windows protected your PC": click **More info → Run anyway**.
+**Android 7 lub nowszy (tylko Amanita Notes):** pobierz i otwórz plik `.apk`. Android może zapytać o zgodę na instalowanie aplikacji z tego źródła. / **Android 7 or newer (Amanita Notes only):** download and open the `.apk` file. Android may ask you to allow installing apps from this source.
+
+Programy dla Windows nie są jeszcze podpisane, więc Windows może pokazać „System Windows ochronił ten komputer”: kliknij **Więcej informacji → Uruchom mimo to**. / The Windows programs are not code-signed yet, so Windows may show "Windows protected your PC": click **More info → Run anyway**.
 
 ## Prywatność / Privacy
-Programy nie wysyłają żadnych danych i nie mają telemetrii. / The programs send no data and have no telemetry.
+Żaden program nie ma telemetrii. / None of the programs has telemetry.
+
+- **Amanita Player** i **Amanita Clipboard** nie wysyłają żadnych danych. / **Amanita Player** and **Amanita Clipboard** send no data.
+- **Amanita Notes** działa bez konta i bez internetu. Treść notatek wysyła tylko wtedy, gdy je udostępniasz lub synchronizujesz, i szyfruje ją na Twoim urządzeniu. Wysyłanie wymaga konta (adres e-mail). Raz dziennie program pyta o numer najnowszej wersji; możesz to wyłączyć. Tryb „Tylko offline” wyłącza wszystkie połączenia programu. / **Amanita Notes** works without an account and without the internet. It sends the content of notes only when you share or sync them, and encrypts it on your device. Sending needs an account (an e-mail address). Once a day the program asks for the number of the newest version; you can switch this off. "Offline only" switches off every connection of the program.
+
+Polityka prywatności: https://amanita.band/prywatnosc/ / Privacy policy: https://amanita.band/en/privacy/
 
 ## Licencja / License
-Darmowe do użytku osobistego i niekomercyjnego; użycie komercyjne wymaga pisemnej zgody autora. Tekst licencji (wersja robocza) jest w każdym ZIP-ie. / Free for personal, non-commercial use; commercial use needs the author's written permission. The license text (a draft) is in every ZIP.
+Darmowe do użytku osobistego i niekomercyjnego; użycie komercyjne wymaga pisemnej zgody autora. Tekst licencji (wersja robocza) jest w każdym ZIP-ie i w programie (zakładka Licencja). / Free for personal, non-commercial use; commercial use needs the author's written permission. The license text (a draft) is in every ZIP and in the program (the License tab).
 
 Wsparcie projektu / Support: https://ko-fi.com/amanita_band
